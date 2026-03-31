@@ -1,0 +1,16 @@
+
+A)
+1. Fragment 1: Operator rest (...elementy).
+   Fragment 2: Operator spread (...tablica).
+2. Błąd w fragmencie 3: Operator rest musi być zawsze OSTATNIM parametrem na liście.
+3. Wynik funkcjaA(10, 20, 30): Tablica [10, 20, 30].
+
+B)
+1. function oblicz(mnoznik, ...liczby) { ... } // rest na końcu
+2. function przetwarzaj(grupa1, grupa2) { ... } // usunięcie podwójnego rest
+3. function formatuj(...tekst) { console.log(...tekst); } // dodanie rest
+
+C)
+1. Nazwa "rest": Pochodzi od "the rest" (reszta) – zbiera wszystkie pozostałe argumenty, dla których nie zdefiniowano oddzielnych zmiennych.
+2. Rest vs Arguments: Rest to prawdziwa tablica (Array), ma metody typu .map() i działa w funkcjach strzałkowych. Arguments to obiekt tablicopodobny bez metod tablicowych.
+3. Typ: Rest tworzy PRAWDZIWĄ tablicę. Znaczenie: Można na niej od razu używać metod tablicowych (.filter, .reduce, .sort) bez dodatkowej konwersji.
